@@ -1,0 +1,10 @@
+# Credentials
+gcs.json
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Data files
+*.parquet
